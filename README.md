@@ -12,7 +12,7 @@
 
 ## projects
 
-**📔 [mindfuul](https://mindfuul.com)** - (coming soon) a guided journaling ios app that gets you off of your phone at night and in the morning.
+<!-- **📔 [mindfuul](https://mindfuul.com)** - (coming soon) a guided journaling ios app that gets you off of your phone at night and in the morning. -->
 
 **📆 [calent](https://calent.xyz)** - a minimal calendar + note taking web app for students
 
