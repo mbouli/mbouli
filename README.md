@@ -12,14 +12,17 @@
 
 ## projects
 
-**📔 [mindfuul](https://mindfuul.com)** - (coming soon) a guided journaling ios app that gets you off of your phone at night and in the morning.
+**📔 [mindfuul](https://mindfuul.com)** - (coming soon) a guided journaling iOS app that prevents doomscrolling.
+
+**📸 [mase.zip](https://mase.zip)** - my photography portfolio website
 
 **📆 [calent](https://calent.xyz)** - a minimal calendar + note taking web app for students
 
 **🎛️ [onemix](https://github.com/mbouli/onemix)** - a menu bar app that gives you per-app audio control on mac. 
 
-**🐠 [deskfish](https://github.com/mbouli/deskfish)** - lively digital fish that live in an esp32-S3 on your desk
+<!--- **🐠 [deskfish](https://github.com/mbouli/deskfish)** - lively digital fish that live in an esp32-S3 on your desk
 
 <div align="left">
   <a href="https://github.com/mbouli/deskfish"><img src="https://github.com/mbouli/mbouli/blob/main/src/img/timelapse.gif" width="23%" /></a>
-</div>
+</div> 
+-->
